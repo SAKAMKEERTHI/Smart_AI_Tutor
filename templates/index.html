@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart AI Tutor</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="container">
+    <aside class="sidebar">
+      <div class="menu">
+        <button>Artificial Intelligence</button>
+        <button>Machine Learning</button>
+        <button>Python Programming</button>
+        <button>Databases & DBMS</button>
+        <button>Operating Systems</button>
+      </div>
+      <div class="bottom">
+        <div class="toggle-group">
+          <label>Quiz Mode</label>
+          <label class="switch">
+            <input type="checkbox" id="quizToggle">
+            <span class="slider round"></span>
+          </label>
+        </div>
+        <div class="toggle-group">
+          <label>Theme</label>
+          <label class="switch">
+            <input type="checkbox" id="themeToggle">
+            <span class="slider round"></span>
+          </label>
+        </div>
+      </div>
+    </aside>
+
+    <main class="chat-area">
+      <div class="chat-header">
+        <h1>Smart AI Tutor</h1>
+        <p>Online color. do Honch2001!</p>
+        <div class="controls">
+          <button id="viewBtn">⬆ View</button>
+          <button id="stopBtn">⏹ Stop</button>
+          <select id="voiceSelect">
+            <option>Default Voice</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="chatBox" class="chat-box">
+        <div class="msg bot">Listening... speak your question.</div>
+        <div class="msg bot">Stopped listening</div>
+        <div class="msg bot">Yes, I can hear you loud and clear!</div>
+        <div class="msg user">can u hear me</div>
+        <div class="msg user">what is data analytice</div>
+        <div class="msg bot">
+          PCA is a technique for reducing dimensionality by transforming vectors into a new set of orthogonal components.
+        </div>
+      </div>
+
+      <div class="chat-input">
+        <input id="userInput" type="text" placeholder="Type your question..." />
+        <button id="sendBtn">Send</button>
+      </div>
+    </main>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
